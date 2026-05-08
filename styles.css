@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+.page{
+    height: 100vh;
+    width: 100%;
+    background-color: #EFF0F0;
+}
+
+.box1{
+    height: 40%;
+    width: 100%;
+    background-color: red;
+    display: flex;
+}
+
+.mini1{
+    height: 100%;
+    width: 10%;
+    background-color: black;
+}
+
+
+
+.mini2{
+    height: 100%;
+    width: 80%;
+    background-color: palegoldenrod;
+}
+
+.mini3{
+    height: 100%;
+    width: 10%;
+    background-color: rgb(137, 132, 132);
+}
+
+/* https://i.etsystatic.com/23285526/r/il/d65980/6204714142/il_794xN.6204714142_69u4.jpg */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.box2{
+    height: 30%;
+    width: 100%;
+    background-color: blue;
+}
+
+.box3{
+    height: 30%;
+    width: 100%;
+    background-color:green;
+}
